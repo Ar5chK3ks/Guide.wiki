@@ -1,63 +1,63 @@
-+ <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** Normally the answer is no, but at the time of writing the latest version (10.7.0) is hackable as long as you have a compatible game.
++ <a name="faq_latestfw" />**Q:** *Ich bin auf der neusten Firmware, ist mein Gerät hackbar?*    
+  **A:** Die normale Antwort lautet: "Nein", aber während dieser Guide geschrieben wurde, ist die neuste Version(10.7.0) hackbar, wenn man ein kompatibles Spiel besitzt.
 
-+ <a name="faq_updatecfw" />**Q:** *How do I update CakesFW / Luma3DS?*    
-  **A:** Usually you just have to copy the latest version to your SD card and overwrite the old version, although the release notes for each may contain additional instructions.
++ <a name="faq_updatecfw" />**Q:** *Wie update ich CakesFW / Luma3DS?*    
+  **A:** Normalerweise kopiert man einfach die neuste Version auf die SD Karte und überschreibt die alte, aber die Release Notes jeder Version können noch zusätzliche Anweisungen enthalten.
 
-+ <a name="faq_rednand" />**Q:** *What is the difference between RedNAND and EmuNAND?*    
-  **A:** RedNAND and EmuNAND are both different types of [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) with small differences in the way they are handled behind the scenes. The main advantage to using RedNAND instead of EmuNAND is that RedNAND will *always* use the smallest [NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size) the device offers, regardless of the size of the SysNAND chip. For example, a New 3DS user with a 1.8GB internal NAND chip will only have to use 1.2GB for all RedNAND backups.
++ <a name="faq_rednand" />**Q:** *Was ist der Unterschied zwischen RedNAND und EmuNAND?*    
+  **A:** RedNAND und EmuNAND sind beide verschiedene Typen von [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) und es gibt kleine Unterschiede wie sie alles im Hintergrund handhaben. Der größte Vorteil RedNAND über EmuNAND zu benutzen, ist das RedNAND *immer* die kleinste [NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size) des Gerätes nutzt, hierbei ist es egal wie groß der SysNAND-Chip ist. Zum Beispiel: Ein New 3DS nutzer mit einem 1.8GB internen NAND-Chip wird nur 1.2GB für alle RedNAND Backups verwenden müssen.
 
-+ <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
-  **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
++ <a name="faq_gatewaysky" />**Q:** *Ich habe von den Flashkarten gehört für die ich bezahlen muss (Gateway, Sky3DS, etc), brauche ich diese?*    
+  **A:** Nein. arm9loaderhax ist eine bessere Methode hax zu laden, welche sehr früh in der Boot-Sequenz läuft und eröffnet solche Möglichkeiten, wie eine wahre Custom Firmware.
 
-+ <a name="faq_need" />**Q:** *What do I need to do this guide?*    
-  **A:** This guide can be completely done with free software and **(if you are on 10.6.0 or 10.7.0)** a compatible game such as **([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds) + either a [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) or an already haxed 3DS)** OR **([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (works without any extras))** OR **([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4) + either a [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) or an already haxed 3DS)**    
-    *Note: If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.*
++ <a name="faq_need" />**Q:** *Was brauche ich für diesen Guide?*    
+  **A:** Dieser Guide ist komplett mit kostenloser Software und **(wenn du auf der Firmware 10.6.0 oder 10.7.0 bist)** einem kompatiblen Spiel wie **([Ocarina of Time 3D](http://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds) + entweder einem [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) oder einem schon gehackten 3DS)** ODER **([Cubic Ninja](http://www.amazon.com/dp/B004SG211I) (funktioniert ohne Extras))** ODER **([Pokemon Super Mystery Dungeon](http://www.amazon.com/dp/B00YC7DZP4) + entweder einem [PowerSaves Pro](http://www.amazon.com/dp/B00IVJ1M7M/) oder einem schon gehackten 3DS)**    
+    *Note: Wenn du ein Spiel für den Homebrew Launcher verwendest, wirst du es auch anstatt browserhax oder menuhax nutzen müssen, wenn du auf Firmware 10.6.0/10.7.0 bist. Nach dem anfänglichen downgrade auf Firmware 9.2.0, brauchst du nicht länger ein Spiel um den Guide zu beenden.*
 
-+ <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
-  **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
++ <a name="faq_risky" />**Q:** *Wie riskant ist meine Konsole zu hacken?*    
+  **A:** Bricks sind mitlerweile *so gut wie* unmöglich solange man keine Sicherheits-Checks ignoriert oder umgeht.
 
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** Yes.
++ <a name="faq_piracy" />**Q:** *Kann ich raubkopierte Spiele spielen?*    
+  **A:** Ja.
 
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
++ <a name="faq_piracy_online" />**Q:** *Kann ich raubkopierte Spiele online spielen ohne gebannt zu werden?*    
+  **A:** Wenn du die CIA-Datei installierst, wirst du nicht gebannt werden. Nutzt du eine Flashcart ist es möglich gebannt zu werden.
 
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
++ <a name="faq_piracy_header" />**Q:** *Brauche ich diese "pirvate header" über die ich gehört habe?*    
+  **A:** Diese braucht man nur für Flashcarts, nicht für über CIA-Dateien installierte Spiele.
 
-+ <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
-  **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.
++ <a name="faq_homebrew" />**Q:** *Kann ich hiermit coolen Homebrews und Emulatoren benutzen?*    
+  **A:** Ja! Custom Firmware gibt nicht nur die Möglichkeit den Homebrew Launcher zu benutzen, sondern es gibt dir auch die Möglichkeit alle Firmware Versionen zu hacken, das bedeutet es funktioniert für immer, auch mit Updates.
 
-+ <a name="faq_regionfree" />**Q:** *Can I use this to play games from other regions?*    
-  **A:** Luma3DS supports Region Free patches, which enables users to install games from any region without any extra modification or steps.
++ <a name="faq_regionfree" />**Q:** *Kann ich Spiele aus anderen Regionen spielen?*    
+  **A:** Luma3DS unterstützt die Region Free Patches, welches dem Nutzer ermöglicht Spiele aus jeder Region zu installieren, ohne einen extra Schritt zu benötigen.
 
-+ <a name="faq_arn2cakes" />**Q:** *How do I switch from the old guide to Updated SysNAND + CakesFW / Luma3DS?*    
-  **A:** Just restore your SysNAND from a pre-arm9loaderhax SysNAND backup and follow all of Part 5.
++ <a name="faq_arn2cakes" />**Q:** *Wie wechsel ich von dem alten Guide zu Updated SysNAND + CakesFW / Luma3DS?*    
+  **A:** Stelle einfach ein Backup von einem pre-arm9loaderhax SysNAND wieder her und folge dem kompletten Part 5.
 
-+ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
-  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
++ <a name="faq_updates" />**Q:** *Ist es sicher CFW SysNAND zu updaten?*    
+  **A:** Ja, bist du besorgt, kannst du aber warten bis es bestätigt ist, dass es sicher ist.
 
-+ <a name="faq_support" />**Q:** *Where should I go for support?*    
-  **A:** For support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
++ <a name="faq_support" />**Q:** *Wo sollte ich für Support hingehen?*    
+  **A:** Für Support, kontaktiere Plailect oder irgendeinen anderen Channel Operator auf [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
-+ <a name="faq_le4gbsd" />**Q:** *Can I do this with a 4GB (or smaller) SD card?*    
-  **A:** You might be able to make do with 4GB, but any smaller is pushing it, because the emuNAND itself will take up about 1GB of your card and NAND backups are large. You may have to unmount your SD to transfer files to or from your computer more frequently than the guide instructs. Do so at your own risk.
++ <a name="faq_le4gbsd" />**Q:** *Kann ich dies mit einer 4GB (oder kleineren) SD Karte machen?*    
+  **A:** Du kannst es möglicherweise mit einer 4GB Karte machen, aber kleiner wird schwere, da EmuNAND/RedNAND an sich schon 1GB Platz verbraucht und die Backups ziemlich groß sind. Möglicherweise musst du die SD Karte öfter mit dem PC verbinden um Dateien umher zu schieben, als der Guide dir sagt. Mach dies auf dein eigenes Risiko.
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**Q:** *Kann ich eine 128GB (oder größere) SD Karte verwenden?*    
+  **A:** Ja, aber manche Nutzer haben Verlangsamungen mit einer SD Karte dieser Größe gemeldet. Auch kann die Karte nicht auf exFAT formatiert genutzt werden, sie muss auf FAT32 formatiert werden.
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**Q:** *Wie wechsel ich zu einer anderen SD Karte am Ende des Guides?*    
+  **A:** Kopier einfach alle Dateien auf die neue SD Karte.
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**Q:** *Kann ich meine NNID behalten?*    
+  **A:** Wenn du mit einer NNID startest und jeden Schritt exakt befolgst, wirst du deine NNID am Ende behalten.
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**Q:** *Was ist mit einem System Transfer??*    
+  **A:** Sobald man den Guide beendet hat, kann man von und auf einen 3DS oder 2DS, welcher arm9loaderhax installiert hat genau wie eine normale Konsole das System Transfer feature nutzen(man wird alle nicht legitimen Spiele/Themes/DLCs während des Transfers verlieren; Spielstände bleiben, auch wenn man das Spiel verloren hat).
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** You may be able to complete up to part 3 of the guide (getting emuNAND running). However, part 4 as of now requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**Q:** *Kann ich den Guide auch ohne einen Computer machen (z.B. mit einem Android Gerät)?*    
+  **A:** Du wirst möglicherweise bis Part 3 kommen (RedNAND zum laufen bringen). Wie auch immer, Part 4 brauch bis jetzt einen Computer um FBI in der Health & Safety App zu injezieren.
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**Q:** *Hilfe! Etwas schlimmes ist passiert und ich kann nicht mehr booten...*    
+  **A:** Bitte guck auf diesen [[Problem Guide|Troubleshooting]].
