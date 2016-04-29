@@ -1,7 +1,7 @@
 [Home](https://github.com/Ar5chK3ks/Guide/wiki)    
 [FAQ](https://github.com/Ar5chK3ks/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+[Troubleshooting](https://github.com/Ar5chK3ks/Guide/wiki/Troubleshooting)    
+**[Get Started](https://github.com/Ar5chK3ks/Guide/wiki/Get-Started)**
 
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
