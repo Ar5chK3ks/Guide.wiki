@@ -1,6 +1,6 @@
 [Startseite](https://github.com/Ar5chK3ks/Guide/wiki)    
 [FAQ](https://github.com/Ar5chK3ks/Guide/wiki/FAQ)    
-[Problembehandlung](https://github.com/Ar5chK3ks/Guide/wiki/Troubleshooting)    
+[Problembehandlung](https://github.com/Ar5chK3ks/Guide/wiki/Problembehandlung)    
 **[Get Started](https://github.com/Ar5chK3ks/Guide/wiki/Get-Started)**
 
 
