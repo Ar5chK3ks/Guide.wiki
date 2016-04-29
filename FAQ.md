@@ -60,4 +60,4 @@
   **A:** Du wirst möglicherweise bis Part 3 kommen (RedNAND zum laufen bringen). Wie auch immer, Part 4 brauch bis jetzt einen Computer um FBI in der Health & Safety App zu injezieren.
 
 + <a name="faq_problem" />**Q:** *Hilfe! Etwas schlimmes ist passiert und ich kann nicht mehr booten...*    
-  **A:** Bitte guck auf diesen [[Problem Guide|Troubleshooting]].
+  **A:** Bitte guck auf diesen [[Problem Guide|Problembehandlung]].
