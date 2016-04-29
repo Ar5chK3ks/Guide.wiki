@@ -1,7 +1,7 @@
 [Startseite](https://github.com/Ar5chK3ks/Guide/wiki)    
 [FAQ](https://github.com/Ar5chK3ks/Guide/wiki/FAQ)    
 [Problembehandlung](https://github.com/Ar5chK3ks/Guide/wiki/Problembehandlung)    
-**[Get Started](https://github.com/Ar5chK3ks/Guide/wiki/Get-Started)**
+**[Wo fang ich an](https://github.com/Ar5chK3ks/Guide/wiki/Wo-fang-ich-an)**
 
 
 [OTP Info](https://github.com/Ar5chK3ks/Guide/wiki/OTP-Info)    
