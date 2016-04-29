@@ -6,7 +6,7 @@
 
 [OTP Info](https://github.com/Ar5chK3ks/Guide/wiki/OTP-Info)    
 [NAND Größen](https://github.com/Ar5chK3ks/Guide/wiki/NAND-Größen)    
-[Geräte Info](https://github.com/Ar5chK3ks/Guide/wiki/Device-Info)    
+[Geräte Info](https://github.com/Ar5chK3ks/Guide/wiki/Geräte-Info)    
 
 
 [Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
