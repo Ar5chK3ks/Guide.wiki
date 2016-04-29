@@ -5,7 +5,7 @@
 
 
 [OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Größe](https://github.com/Plailect/Guide/wiki/NAND-Größe)    
+[NAND Größe](https://github.com/Ar5chK3ks/Guide/wiki/NAND-Size)    
 [Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
 
 
