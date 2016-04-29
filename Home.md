@@ -1,32 +1,27 @@
-[Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial en Español, pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[Para visitar este tutorial em Português Brasileiro, clique aqui (traduzido por Haagenti).](https://github.com/Haagenti/Guide-pt_BR/wiki)    
 
-#### Read all of the introductory pages before proceeding.
+#### Lies dir alle Einführungsseiten durch bevor du fortfährst.
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**Bevor wir mit dem Guide beginnen, musst du die Risiken des 3DS Hacking kennen: JEDES mal, wenn du dein System modifiziert, gibt es ein Risiko für einen NICHT wiederherstellbaren Brick. Diese sind selten, können aber passieren. Also folge ALLEN Anweisungen EXAKT.**
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+Dieser Guide wurde so entworfen, dass man einen nicht modifizierten 3DS mit normaler Firmware auf eine von arm9loaderhax unterstützte Firmware bringt (dies erlaubt fast vollständige Kontrolle über das Gerät für Dinge, wie das Installieren von Software auf dem Home Menu).
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+**Es gibt immer noch Verwirrung bei den Usern, was für ein Gerät sie besitzen und wie diese heißen. Guckt auf [dieser](https://github.com/Plailect/Guide/wiki/Device-Info) Seite nach Bildern von den verschiedenen Modellen.**
 
-This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JAP, or USA regions on firmware 10.7.0 or below.
+Dieser Guide funktioniert mit dem New 3DS, Old 3DS(auch die XL-Varianten), und 2DS aus den Regionen EUR, JAP, oder USA, welche auf der Firmware Version 10.7.0 oder darunter sind.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools). (We use rxTools in the 9.2.0 update guide because nothing else supports very old software versions.)
+Dieser Guide nutzt arm9loaderhax, die neuste und beste Methode für eine Custom Firmware, welche uns nur nach nur Millisekunden in der Boot-Sequenz fast volle Kontrolle über das System gibt, dies ist ähnlich dem Effekt von BootMii auf der Wii. Dies gibt zahlreiche Vorteile und deshalb wird empfohlen diesen Guide zu benutzt anstatt einen anderen, welcher auf veralteter Software basiert(z.B. menuhax oder rxTools). (Wir nutzen rxTools in dem 9.2.0 Update Guide, weil es nichts anderes gibt, das sehr alte Software Versionen unterstützt.)
 
-This guide will take you through the steps of getting an entrypoint into the HomeBrew Launcher, downgrading to 9.2.0 to re-enable ARM9-kernel exploits that were blocked, downgrading to version 2.1.0 to get the console-unique OTP, restoring back to 9.2.0, and finally installing arm9loaderhax + CakesFW / Luma3DS for permanent homebrew on SysNAND and true custom firmware.
+Dieser Guide wird dich durch die Schritte einen Zugangspunkt zum Homebrew Launcher zu bekommen, das Gerät auf Firmware 9.2.0 zu downgraden um ARM9-kernel exploits wieder funktionstüchtig zu machen, das Gerät auf Firmware 2.1.0 zu downgraden um die Konsolen-spezifische OTP zu bekommen, die Wiederherstellung auf die Firmware 9.2.0 und zu letzt die Installation von arm9loaderhax + CakesFW / Luma3DS für durchgehenden Homebrew Zugriff auf SysNAND zu bekommen und einer wirklichen Custom Firmware.
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
+**Wenn alles nach Plan verläuft, wirst du nichts an Dateien verlieren und mit allem was du vorher hattest rausgehen(games, NNID, saves, etc werden erhalten bleiben).**
 
-The China, Korea, and Taiwan regions shipped with version 4.X which is after the OTP lockout, and as such *cannot* downgrade far enough to get their OTP or use arm9loaderhax.
+Die Regionen China, Korea, und Taiwan wurden mit der Firmware Version 4.X versand, was nach dem OTP lockout ist, und deshalb ist es *nicht* möglich diese weit genug zu downgraden, um deren OTP zu bekommen oder arm9loaderhax zu benutzen.
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+Ein großer Teil des Guides besteht aus langwierigen NAND dumps und downgrade Prozessen, deshalb kann der Guide dank des langsamen 3DS Prozessors *mehrere* Stunden in Anspruch nehmen.
 
-C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
+C, K, und T Regionen könnten möglicherweise für kurze Zeit auf U, E, oder J wechseln, aber das ist nicht das Ziel dieses Guides.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
+Dieser Guide wurde von Plailect geschrieben, von mir übersetzt und die Leute drüben auf [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) haben die Software erstellt. Guck auf die Credits Seite um die kompletten Credits einzusehen.Dieser Guide würde nicht ohne sie existieren.
 
 Sha256Sum | Zip File
 :---: | :---:
