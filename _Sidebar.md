@@ -4,9 +4,9 @@
 **[Get Started](https://github.com/Ar5chK3ks/Guide/wiki/Get-Started)**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Größe](https://github.com/Ar5chK3ks/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[OTP Info](https://github.com/Ar5chK3ks/Guide/wiki/OTP-Info)    
+[NAND Größen](https://github.com/Ar5chK3ks/Guide/wiki/NAND-Größen)    
+[Geräte Info](https://github.com/Ar5chK3ks/Guide/wiki/Device-Info)    
 
 
 [Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
